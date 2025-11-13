@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard IoT - Ciudad Inteligente</title>
+
+  <!-- Chart.js + Plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@1.1.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns"></script>
+
+  <!-- JS principal -->
+  <script defer src="/static/main.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #f9f9f9;
+    }
+
+    h1, h2 {
+      color: #333;
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .alert-card {
+      display: inline-block;
+      margin-right: 20px;
+      padding: 15px;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      min-width: 180px;
+    }
+
+    .alert-card h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .alert-card .count {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      background-color: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    canvas {
+      max-width: 100%;
+      height: 300px;
+      margin-top: 20px;
+    }
+
+    .semaforo-zona {
+      display: inline-block;
+      margin: 5px;
+      padding: 15px;
+      border-radius: 8px;
+      background: #eee;
+      font-weight: bold;
+      width: 180px;
+      text-align: center;
+    }
+
+    .semaforo-table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    .semaforo-table th, .semaforo-table td {
+      text-align: center;
+      padding: 12px;
+      border: 1px solid #ccc;
+    }
+
+    .semaforo-ok {
+      background-color: #d4edda;
+      color: #155724;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+
+    .semaforo-alerta {
+      background-color: #f8d7da;
+      color: #721c24;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+
+
+    .verde { background-color: #d4edda; color: #155724; }
+    .amarillo { background-color: #fff3cd; color: #856404; }
+    .rojo { background-color: #f8d7da; color: #721c24; }
+  </style>
+</head>
+
+<body>
+
+  <h1>📊 Dashboard - Sensores Ciudad Inteligente</h1>
+
+<!-- 📋 Tabla resumen por sensor y zona -->
+  <div class="section">
+    <h2>1. 📋 Resumen de mensajes recibidos por sensor y zona</h2>
+    <table id="tabla-resumen">
+      <thead>
+        <tr>
+          <th>Sensor</th>
+          <th>Centro</th>
+          <th>Parque</th>
+          <th>Zona Escolar</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <!-- 🚦 Visualización de zonas (semáforo) -->
+<div class="section">
+  <h2>2. Estatus de alarma y valores por sensor y zona</h2>
+  <table class="semaforo-table">
+    <thead>
+      <tr>
+        <th>Zona</th>
+        <th>Temperatura</th>
+        <th>Humedad</th>
+        <th>Calidad Aire</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Centro</td>
+        <td id="sem-temperatura-centro"></td>
+        <td id="sem-humedad-centro"></td>
+        <td id="sem-aire-centro"></td>
+      </tr>
+      <tr>
+        <td>Parque</td>
+        <td id="sem-temperatura-parque"></td>
+        <td id="sem-humedad-parque"></td>
+        <td id="sem-aire-parque"></td>
+      </tr>
+      <tr>
+        <td>Zona Escolar</td>
+        <td id="sem-temperatura-zona_escolar"></td>
+        <td id="sem-humedad-zona_escolar"></td>
+        <td id="sem-aire-zona_escolar"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+  <!-- 🔔 Indicador de alertas por sensor -->
+  <div class="section" id="alertas">
+    <h2>3. 🔔 Total de alertas recibidas por sensor</h2>
+    <div class="alert-card"><h3>Total Alertas de Temperatura</h3><div class="count" id="alert-temperatura">0</div></div>
+    <div class="alert-card"><h3>Total Alertas de Humedad</h3><div class="count" id="alert-humedad">0</div></div>
+    <div class="alert-card"><h3>Total Alertas de Calidad del Aire</h3><div class="count" id="alert-aire">0</div></div>
+  </div>
+
+
+  <!-- 📈 Gráficas individuales por sensor -->
+  <div class="section">
+    <h2>4. 📈 Gráficas individuales por sensor</h2>
+    <canvas id="line-temperatura"></canvas>
+    <canvas id="line-humedad"></canvas>
+    <canvas id="line-aire"></canvas>
+  </div>
+
+  <!-- 📊 Histograma por sensor -->
+  <div class="section">
+    <h2>5. 📊 Histograma por sensor</h2>
+    <canvas id="hist-temperatura"></canvas>
+    <canvas id="hist-humedad"></canvas>
+    <canvas id="hist-aire"></canvas>
+  </div>
+
+
+</body>
+</html>

@@ -1,0 +1,2474 @@
+[
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 33.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 25.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 33.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 47.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 69.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 86.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 993.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 679.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 602.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:09:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 30.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 20.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 29.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 84.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 80.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 56.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 835.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 678.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 455.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:08:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 23.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 21.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 29.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 59.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 78.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 20.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 488.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 784.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 989.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:07:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 27.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 34.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 42.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 71.2,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 52.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1123.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 706.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1104.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:06:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 19.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 32.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 29.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 53.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 24.0,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 27.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 692.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 518.8,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 782.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:05:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 28.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 17.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 54.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 79.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 33.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 554.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 1185.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 976.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:04:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 34.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 25.0,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 85.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 64.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 61.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 427.1,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 808.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1068.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:03:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 25.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 31.2,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 17.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 30.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 60.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 71.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 868.8,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 1075.7,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1197.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:02:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 19.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 27.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 28.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 24.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 55.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 30.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 759.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 551.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 716.7,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:01:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 17.2,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 32.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 27.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 39.2,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 43.0,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 87.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 867.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 570.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 573.1,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 13:00:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 25.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 29.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 32.0,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 66.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 46.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 88.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 724.7,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 1178.8,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 401.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:59:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 25.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 34.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 21.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 79.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 30.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 36.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1008.1,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 508.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 597.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:58:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 19.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 15.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 19.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 81.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 78.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 50.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 413.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 444.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 657.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:57:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 26.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 29.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 21.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 71.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 49.0,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 51.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 705.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 744.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1177.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:56:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 33.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 15.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 22.2,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 50.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 33.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 30.2,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1071.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 1044.8,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 450.7,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:55:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 27.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 24.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 22.9,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 55.7,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 23.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 59.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1193.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 721.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1197.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:54:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 30.2,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 20.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 21.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 39.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 51.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 59.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 521.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 979.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 656.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:53:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 34.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 20.2,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 32.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 64.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 64.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 81.0,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1009.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 766.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1073.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:52:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 34.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 32.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 31.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 88.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 76.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 50.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1091.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 1191.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 768.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:51:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 28.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 20.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 29.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 24.7,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 42.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 532.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 419.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 931.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:50:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 18.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 22.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 19.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 68.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 49.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 37.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 877.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 507.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 986.1,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:49:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 33.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 21.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 18.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 32.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 29.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 43.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 850.1,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 660.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1039.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:48:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 28.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 19.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 21.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 34.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 32.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 79.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1164.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 848.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 485.8,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:47:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 24.1,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 34.9,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 31.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 36.7,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 64.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 82.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 1041.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 477.7,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 845.4,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:46:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 24.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 30.7,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 18.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 76.2,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 43.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 73.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 456.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 1155.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 591.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:45:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 22.4,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 24.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 32.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 48.2,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 31.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 57.3,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 615.2,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 464.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 744.1,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:44:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 20.2,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 28.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 70.6,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 60.2,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 57.8,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 868.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 673.6,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 764.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:43:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 15.8,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 19.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.9,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 47.5,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 59.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 82.7,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 443.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 782.1,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 961.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:42:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 15.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 32.9,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 17.5,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 56.7,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 42.1,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 57.9,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 489.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 469.0,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1166.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:41:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 20.3,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 26.2,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 31.0,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "centro",
+    "valor": 44.4,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "humedad.centro"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "parque",
+    "valor": 44.0,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "humedad.parque"
+  },
+  {
+    "tipo": "humedad",
+    "zona": "zona_escolar",
+    "valor": 33.0,
+    "unidad": "%",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "humedad.zona_escolar"
+  },
+  {
+    "tipo": "aire",
+    "zona": "centro",
+    "valor": 786.3,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "aire.centro"
+  },
+  {
+    "tipo": "aire",
+    "zona": "parque",
+    "valor": 676.9,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "aire.parque"
+  },
+  {
+    "tipo": "aire",
+    "zona": "zona_escolar",
+    "valor": 1025.5,
+    "unidad": "ppm",
+    "timestamp": "2025-11-13 12:40:49",
+    "cola": "aire.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 25.44,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 18.07,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.77,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 27.83,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 19.64,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 28.19,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 19.89,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 20.66,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.33,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.53,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 17.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.42,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 25.02,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 25.44,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 18.07,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.77,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 27.83,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 19.64,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 28.19,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 19.89,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 20.66,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.33,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.53,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 17.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.42,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 25.02,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 25.44,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 18.07,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.77,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 27.83,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 19.64,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 28.19,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 19.89,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 20.66,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.33,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 20.53,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "centro",
+    "valor": 17.6,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.centro"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "parque",
+    "valor": 23.42,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.parque"
+  },
+  {
+    "tipo": "temperatura",
+    "zona": "zona_escolar",
+    "valor": 25.02,
+    "unidad": "\u00b0C",
+    "timestamp": "2025-11-13 06:13:51",
+    "cola": "temperatura.zona_escolar"
+  }
+]

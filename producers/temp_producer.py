@@ -33,7 +33,7 @@ if not os.path.exists(csv_log):
 
 # === Función para enviar temperatura ===
 def enviar_temperatura(zona):
-    temperatura = round(random.uniform(15, 25), 2)
+    temperatura = round(random.uniform(15, 32), 2)
     mensaje = {
         "tipo": "temperatura",
         "zona": zona,
