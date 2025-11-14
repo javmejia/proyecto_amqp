@@ -1,5 +1,3 @@
-# consumers/monitor_consumer.py
-
 import pika
 import json
 import os
